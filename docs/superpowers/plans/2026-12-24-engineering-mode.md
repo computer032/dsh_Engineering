@@ -76,8 +76,8 @@
 - [x] 真实新会话 E2E：选“工程模式”→ 调 `engineering_begin` → 第 1 轮问题卡片 → 提交回答 → 第 2 轮问题；落盘 `gong_cheng_mod/sessions/<会话ID>/.engineering/state.json`（rounds=1）与 `docs/采访记录.md`。
 
 ### Task 8: 提交并上传 GitHub
-- [ ] `git init`、提交源码（不含会话运行时 `/sessions/`）。
-- [ ] 询问/使用用户的 GitHub 凭据完成 push 到 `https://github.com/computer032/dsh_Engineering`。
-- [ ] 验证远程仓库可读（`git ls-remote`）。
-- [ ] 尽可能用 GitHub URL 走一次真实安装验证；若不可行，说明原因与替代验证（本地安装已通过）。
-- [ ] 生成最终 `docs/完工报告.md`（本次构建的文件位置、改动说明、系统改动）。
+- [x] `git init`、提交源码（不含会话运行时 `/sessions/`、本地 `evidence/`）→ 首发提交 `5796081`。
+- [x] 用户已在浏览器登录 GitHub；通过本机 Git Credential Manager 完成 `git push -u origin main`（不读取/不保存密码文本）。
+- [x] 验证远程仓库可读：`git ls-remote origin` 与本地 HEAD 一致；GitHub API 确认 public、默认分支 main。
+- [x] 用 GitHub URL 走了一次真实安装验证：移除本地 link 安装 →（清理残留 junction 后）`install_bundle https://github.com/computer032/dsh_Engineering` → `application: applied` → 已安装插件 active → 预设重新出现。详见 `docs/验证记录.md` 第 6 节。
+- [x] 生成最终 `docs/完工报告.md`（本次构建的文件位置、改动说明、系统改动、验证与遗留）。
