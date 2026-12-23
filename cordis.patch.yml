@@ -1,0 +1,12 @@
+# 工程模式（Engineering Mode）· DeepSeek Harness 插件
+#
+# 插入一个 Host 插件行。插件激活时：
+#   1. 动态注册“工程模式” Agent 预设（agentPresets.register）；
+#   2. 为正在使用该预设的 Agent 挂上工程模式提示词、工具与文件/系统改动守护；
+#   3. 插件停用时，预设、提示词、工具与守护一并撤下。
+#
+# 不需要静态插入 preset-engineering 行：预设由 Host 插件动态注册，
+# 因此只有本插件处于开启状态时，“工程模式”才会出现在 Agent 预设中。
+- insert:
+    - id: gong-cheng-mode
+      name: 'dsh-engineering-mode'

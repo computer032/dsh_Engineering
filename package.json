@@ -1,0 +1,54 @@
+{
+  "name": "dsh-engineering-mode",
+  "version": "1.0.0",
+  "description": "工程模式：先采访、再审核、后施工的 DeepSeek Harness Agent 预设插件。",
+  "private": false,
+  "type": "module",
+  "license": "MIT",
+  "author": "computer032",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node tests/static-check.mjs"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "agent-preset",
+    "engineering-mode",
+    "requirement-interview"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/computer032/dsh_Engineering.git"
+  },
+  "homepage": "https://github.com/computer032/dsh_Engineering#readme",
+  "bugs": {
+    "url": "https://github.com/computer032/dsh_Engineering/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

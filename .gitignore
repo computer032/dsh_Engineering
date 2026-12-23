@@ -1,0 +1,8 @@
+# Runtime folders created by engineering-mode sessions in this workspace.
+/sessions/
+# Local UI-verification screenshots (contain the user's sidebar/account area; never publish).
+/evidence/
+# Node/test output (the bundle itself has no runtime dependencies).
+node_modules/
+*.log
+.DS_Store

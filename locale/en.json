@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Engineering mode",
+    "description": "An Agent preset that interviews first, gets your approval on a written requirements document, then builds. While this plugin is on, Settings → Agent presets → Custom shows 工程模式; turning it off removes the preset. It asks at most 10 interview rounds, reports each stage, writes project files only inside <workspace>/gong_cheng_mod/sessions/<session-id>, and blocks C: drive or system changes without your explicit approval. A completion report is written to docs/完工报告.md."
+  }
+}
